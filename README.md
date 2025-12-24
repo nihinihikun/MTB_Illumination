@@ -25,7 +25,7 @@ XIAO ESP32C3 と ESP-NOW を使用して，マウンテンバイク（MTB）の�
 - **電源**: 単 4 電池 x4 本 (各ユニットにつき) + 3.3V/5V レギュレータ構成
 - **その他**: 固定用 3D プリント部品，配線材など
 
-詳細な BOM や組み立て方法は[Zenn の記事(公開予定)](https://zenn.dev/)を参照してください．
+詳細な BOM や組み立て方法は[Zenn の記事]([https://zenn.dev/](https://zenn.dev/nihinihikun/articles/68ab5131759ccf))を参照してください．
 
 ## 開発環境
 
